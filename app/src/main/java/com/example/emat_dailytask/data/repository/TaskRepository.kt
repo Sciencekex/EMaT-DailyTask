@@ -33,4 +33,8 @@ class TaskRepository(private val dao: TaskRecordDao) {
     suspend fun getRecordsByYearCategory(year: Int, category: String): List<TaskRecord> {
         return dao.getRecordsByYearAndCategory(year, category)
     }
+
+    suspend fun findOneByYearCategoryQuestion(year: Int, category: String, qNum: Int): TaskRecord? {
+        return dao.findOneByYearCategoryQuestion(year, category, qNum)
+    }
 }

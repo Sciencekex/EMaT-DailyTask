@@ -30,4 +30,7 @@ interface TaskRecordDao {
 
     @Query("SELECT * FROM task_records WHERE year = :year AND category = :category")
     suspend fun getRecordsByYearAndCategory(year: Int, category: String): List<TaskRecord>
+
+    @Query("SELECT * FROM task_records WHERE year = :year AND category = :category AND questionNumber = :qNum ORDER BY date DESC LIMIT 1")
+    suspend fun findOneByYearCategoryQuestion(year: Int, category: String, qNum: Int): TaskRecord?
 }

@@ -47,4 +47,21 @@ object QuestionDataProvider {
             .distinct()
             .sorted()
     }
+
+    fun getCategoryMatrix(): Map<String, Map<Int, List<Int>>> {
+        val categories = listOf("微分積分", "線形代数", "確率・統計")
+        val years = getYears()
+        val result = mutableMapOf<String, Map<Int, List<Int>>>()
+        for (cat in categories) {
+            val yearMap = mutableMapOf<Int, List<Int>>()
+            for (year in years) {
+                val qNums = getQuestionNumbers(year, cat)
+                if (qNums.isNotEmpty()) {
+                    yearMap[year] = qNums
+                }
+            }
+            result[cat] = yearMap
+        }
+        return result
+    }
 }
