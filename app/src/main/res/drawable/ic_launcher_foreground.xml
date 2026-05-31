@@ -6,18 +6,15 @@
     android:viewportHeight="512">
 
     <path
-        android:fillColor="#E67E22"
-        android:fillAlpha="0.90"
+        android:fillColor="#E6E67E22"
         android:pathData="M100,240 L280,160 L400,200 L380,260 L200,280 Z" />
 
     <path
-        android:fillColor="#3498DB"
-        android:fillAlpha="0.85"
+        android:fillColor="#D93498DB"
         android:pathData="M220,320 L340,290 L360,340 L240,370 Z" />
 
     <path
-        android:fillColor="#2ECC71"
-        android:fillAlpha="0.85"
+        android:fillColor="#D92ECC71"
         android:pathData="M80,330 L160,310 L140,420 L70,400 Z" />
 
     <path
