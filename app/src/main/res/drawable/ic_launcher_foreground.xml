@@ -28,4 +28,13 @@
         android:strokeColor="#FFFFFF"
         android:strokeLineCap="round" />
 
+    <!-- EMaT lettering -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2C3E50"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M35,25 L35,17 L42,17 M35,21 L40,21 M35,25 L42,25 M44,25 L44,17 L48,21 L53,17 L53,25 M57,20 C55.5,18,54.5,19,55,21 C55,23.5,57,25.5,59,24 C60.5,22.5,59.5,19.5,57,19.5 L57,25 M61,17 L68,17 M64.5,17 L64.5,25" />
+
 </vector>
