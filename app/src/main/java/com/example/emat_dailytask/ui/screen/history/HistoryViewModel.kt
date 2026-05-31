@@ -9,7 +9,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import java.util.Calendar
@@ -24,11 +24,15 @@ class HistoryViewModel(
 
     private val categoryMatrix = QuestionDataProvider.getCategoryMatrix()
 
-    val categoryMatrices: StateFlow<List<CategoryMatrixData>> = combine(
-        allRecords
-    ) { records ->
-        buildMatrices(records)
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+    val categoryMatrices: StateFlow<List<CategoryMatrixData>> = allRecords
+        .map { records ->
+            buildMatrices(records)
+        }
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5000),
+            initialValue = emptyList()
+        )
 
     private val _dialogState = MutableStateFlow<DialogState?>(null)
     val dialogState: StateFlow<DialogState?> = _dialogState.asStateFlow()
