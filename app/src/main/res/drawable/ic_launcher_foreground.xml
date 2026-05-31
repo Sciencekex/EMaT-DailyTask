@@ -2,39 +2,40 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
+    android:viewportWidth="512"
+    android:viewportHeight="512">
 
-    <!-- 微分積分 - orange polygon -->
     <path
-        android:fillColor="#E6E67E22"
-        android:pathData="M21.09,50.63 L59.06,33.75 L84.38,42.19 L80.16,54.84 L42.19,59.06 Z" />
+        android:fillColor="#E67E22"
+        android:fillAlpha="0.90"
+        android:pathData="M100,240 L280,160 L400,200 L380,260 L200,280 Z" />
 
-    <!-- 線形代数 - blue polygon -->
     <path
-        android:fillColor="#D93498DB"
-        android:pathData="M46.41,67.5 L71.72,61.17 L75.94,71.72 L50.63,78.05 Z" />
+        android:fillColor="#3498DB"
+        android:fillAlpha="0.85"
+        android:pathData="M220,320 L340,290 L360,340 L240,370 Z" />
 
-    <!-- 確率・統計 - green polygon -->
     <path
-        android:fillColor="#D92ECC71"
-        android:pathData="M16.88,69.61 L33.75,65.39 L29.53,88.59 L14.77,84.38 Z" />
+        android:fillColor="#2ECC71"
+        android:fillAlpha="0.85"
+        android:pathData="M80,330 L160,310 L140,420 L70,400 Z" />
 
-    <!-- white accent curve -->
     <path
         android:fillColor="#00000000"
-        android:pathData="M10.55,59.06 Q37.97,37.97,63.28,63.28 T97.03,46.41"
-        android:strokeWidth="1.69"
         android:strokeColor="#FFFFFF"
-        android:strokeLineCap="round" />
-
-    <!-- EMaT lettering -->
-    <path
-        android:fillColor="#00000000"
-        android:strokeColor="#2C3E50"
-        android:strokeWidth="1.6"
+        android:strokeWidth="9"
         android:strokeLineCap="round"
-        android:strokeLineJoin="round"
-        android:pathData="M35,25 L35,17 L42,17 M35,21 L40,21 M35,25 L42,25 M44,25 L44,17 L48,21 L53,17 L53,25 M57,20 C55.5,18,54.5,19,55,21 C55,23.5,57,25.5,59,24 C60.5,22.5,59.5,19.5,57,19.5 L57,25 M61,17 L68,17 M64.5,17 L64.5,25" />
+        android:pathData="M50,280 Q180,180 300,300 T460,220" />
+
+    <group
+        android:strokeColor="#2C3E50"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <path android:pathData="M208,80 L183,80 L183,112 L208,112 M183,96 L203,96" />
+        <path android:pathData="M222,112 L222,80 L238,98 L254,80 L254,112" />
+        <path android:pathData="M288,102 A10,10 0 1,0 268,102 A10,10 0 1,0 288,102 M288,94 L288,112" />
+        <path android:pathData="M302,80 L328,80 M315,80 L315,112" />
+    </group>
 
 </vector>
